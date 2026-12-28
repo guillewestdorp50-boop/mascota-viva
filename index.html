@@ -51,6 +51,52 @@ button{background:linear-gradient(135deg,#75f2d5,#4ec6e8);color:#08243b;box-shad
 @media(max-width:520px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.egg{min-height:120px}.egg-art{height:78px}.panel{padding:16px}.nest{min-height:290px}.guide-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:360px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
+<style id="realistic-egg-finish">
+/* Realismo del cascarón: cambios exclusivamente visuales; no toca el guardado ni la incubación. */
+.egg-shell,.egg-big{isolation:isolate;position:relative;overflow:hidden}
+.egg-shell{
+ border-radius:49% 49% 45% 45%/39% 39% 61% 61%;
+ box-shadow:inset 3px 5px 8px #ffffffa8,inset -9px -13px 17px #0005,
+ inset 0 -2px 3px #0003,0 13px 17px #0007,0 3px 5px #ffffff18;
+}
+.egg-shell:before,.egg-big:before{
+ content:"";position:absolute;z-index:1;inset:0;border-radius:inherit;pointer-events:none;
+ background:
+ radial-gradient(ellipse at 24% 20%,#ffffffc9 0 1px,transparent 2px),
+ radial-gradient(ellipse at 72% 34%,#0003 0 1px,transparent 2px),
+ radial-gradient(ellipse at 42% 62%,#ffffff8a 0 1px,transparent 2px),
+ radial-gradient(ellipse at 78% 76%,#0003 0 1.2px,transparent 2px),
+ radial-gradient(ellipse at 18% 79%,#ffffff70 0 1px,transparent 2px),
+ linear-gradient(112deg,#ffffff35 0%,transparent 24% 68%,#0002 100%);
+ background-size:19px 23px,27px 29px,23px 31px,31px 27px,29px 21px,100% 100%;
+ opacity:.75;mix-blend-mode:soft-light;
+}
+.egg-shell:after,.egg-big:after{
+ content:"";position:absolute;z-index:2;inset:5% 10% 9%;border-radius:48% 48% 46% 46%;
+ pointer-events:none;filter:blur(2px);
+ background:
+ radial-gradient(ellipse at 29% 18%,#fff9 0 5%,#ffffff55 7%,transparent 25%),
+ linear-gradient(108deg,#ffffff30 0%,transparent 31% 65%,#0003 100%);
+}
+.egg-big{
+ border-radius:49% 49% 45% 45%/39% 39% 61% 61%;
+ box-shadow:inset 7px 9px 13px #ffffffa0,inset -15px -21px 24px #0006,
+ inset 0 -3px 5px #0004,0 28px 27px #0009,0 0 32px #b9eaff20;
+}
+.egg-big:before{inset:0;background-size:23px 27px,31px 33px,27px 35px,35px 31px,33px 25px,100% 100%;opacity:.8}
+.egg-big:after{inset:5% 12% 8%;background:radial-gradient(ellipse at 28% 17%,#fff 0 3%,#ffffffb0 5%,#ffffff30 11%,transparent 25%),linear-gradient(108deg,#ffffff35 0%,transparent 30% 65%,#0004 100%);filter:blur(2.5px)}
+.nest{background:
+ radial-gradient(ellipse at 50% 88%,#e8bd7c 0 4%,#a87548 17%,#63452f 32%,transparent 54%),
+ radial-gradient(ellipse at 50% 100%,#2b211e 0 24%,transparent 62%),
+ radial-gradient(ellipse at 50% 16%,#ffffff28,transparent 34%),
+ linear-gradient(145deg,#376b91,#203c65 58%,#172d4d);
+ box-shadow:inset 0 0 55px #06172e99,inset 0 1px #ffffff20,0 12px 32px #0003}
+.nest:after{height:112px;inset:auto 4% 6%;background:
+ repeating-radial-gradient(ellipse at 50% 55%,transparent 0 8px,#d9ad70 9px 11px,#69452e 12px 15px),
+ repeating-linear-gradient(13deg,#b9824e 0 3px,#e0b477 4px 6px,#765033 7px 9px);
+ border-radius:50%;transform:rotate(-2deg);filter:drop-shadow(0 9px 8px #0009);opacity:.9}
+@media(max-width:520px){.egg-big{width:116px;height:151px}}
+</style>
 </head>
 <body><main>
 <div class="top"><div class="brand">H U E V O</div><div class="tag">UNA VIDA POR DESCUBRIR</div></div>
