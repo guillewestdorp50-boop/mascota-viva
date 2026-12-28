@@ -1,0 +1,11 @@
+{
+  "appId": "com.mascotaviva.game",
+  "appName": "Mascota Viva",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}
