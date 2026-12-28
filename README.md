@@ -1,24 +1,22 @@
-# HUEVO — Una vida por descubrir
+# Mascota Viva — APK Android
 
-Juego original de incubación y cuidado de un huevo misterioso.
+Juego original de incubación de huevos misteriosos. El producto principal es una aplicación Android instalable (APK), no una PWA.
 
-## Reglas centrales
-- Se elige únicamente el aspecto del huevo; la criatura permanece oculta hasta el nacimiento.
-- Cada incubación dura 72 horas reales y consecutivas desde el instante de inicio.
-- El progreso y los horarios se guardan localmente para sobrevivir al cierre de la aplicación.
-- El clima exterior se consulta con Open-Meteo y geolocalización del navegador.
-- El microclima del nido se calcula por separado y cambia con las herramientas.
-- Si la consulta meteorológica falla, se conserva la última lectura válida; no se inventa una condición meteorológica nueva.
+## Compilación de producción desde main
+Cada push a `main` y cada ejecución manual de GitHub Actions compilan el APK Android y lo publican como artefacto descargable en la ejecución del workflow **Android APK - Producción**.
 
-## Publicación gratuita
-En GitHub: Settings → Pages → Deploy from a branch → main → /(root) → Save.
-La app se publica en GitHub Pages.
+## Identidad Android
+- Application ID: `com.mascotaviva.game`
+- Nombre visible: Mascota Viva
+- Wrapper nativo: Capacitor Android
 
-## Estado de esta primera versión
-Prototipo funcional inicial: selección visual de 20 huevos, incubación de 72 horas, microclima, herramientas, lectura meteorológica local y persistencia en el navegador.
+## Desarrollo
+`npm install`
+`npm run build`
+`npx cap add android`
+`npx cap sync android`
 
-## Próximas mejoras
-- Arte original definitivo para huevos y criaturas (la especie no se muestra antes de nacer).
-- Catálogo secreto de criaturas con rasgos y evoluciones.
-- Balance fino de tolerancias por huevo, peligros ambientales graduales y pruebas de continuidad.
-- Persistencia de nacimiento y resultado tras reinicios; sincronización horaria más robusta.
+## Estado
+Primera versión del juego empaquetada para Android. La compilación automática actual genera un APK de instalación para validación directa. Para distribuir actualizaciones como APK de producción firmado, se debe configurar una clave de firma persistente en GitHub Actions; no se debe regenerar esa clave entre versiones, porque Android rechazará la actualización por diferencia de firma.
+
+El progreso de incubación se guarda localmente. El clima real se consulta con Open-Meteo cuando hay conexión y permiso de ubicación.
