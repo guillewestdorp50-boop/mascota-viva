@@ -1,0 +1,9 @@
+{
+  "name": "HUEVO — Una vida por descubrir",
+  "short_name": "HUEVO",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101b22",
+  "theme_color": "#101b22",
+  "description": "Cuida un huevo misterioso durante 72 horas reales."
+}
